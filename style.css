@@ -235,19 +235,19 @@ color: white;
 }
 .discount{
   display: flex;
-  justify-content: center;      /* center content */
+  justify-content: center;     
   align-items: center;
   background-color: #5E7140;
   border-radius: 30px;
   margin: 40px auto;
   padding: 20px;
-  max-width: 90%;               /* instead of fixed 700px */
-  width: 60%;                  /* let it scale */
+  max-width: 90%;               
+  width: 60%;                  
   gap: 20px;
   flex-wrap: wrap;     
 }
 .img-side img{
-  max-width: 180px;             /* scale image */
+  max-width: 180px;             
   width: 100%;
   height: auto;
 }
@@ -352,7 +352,7 @@ color: white;
   font-size: 12px;
 }
 .inbox{
-  width: 320px;
+  width: 390px;
   height: 66px;
   background-color: #5E7140;
   display: flex;
@@ -446,10 +446,18 @@ color: white;
   color: #aaa;
 }
 
-@media (min-width: 786px) {
+@media (max-width: 786px) {
   .navbar {
-    flex-direction: column;
+    flex-direction: row !important;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
 
+  }
+    .nav-links {
+    flex-direction: row !important;  
+    flex-wrap: wrap;
+    gap: 15px;
   }
   .D-card {
     flex-direction: column;
@@ -464,7 +472,7 @@ color: white;
 }
 
 @media (max-width: 768px) {
-  .navbar {
+  .nav-links {
     flex-direction: column;
     gap: 20px;
   }
